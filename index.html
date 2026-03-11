@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Mundo Toy Story</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+
+<img class="logo" src="https://upload.wikimedia.org/wikipedia/commons/0/0c/Toy_Story_logo.svg">
+
+<h1>Mundo Toy Story</h1>
+<p>Um site educativo e divertido para crianças</p>
+
+</header>
+
+<nav>
+<a href="#historia">História</a>
+<a href="#personagens">Personagens</a>
+<a href="#livros">Livros</a>
+<a href="#quiz">Quiz</a>
+</nav>
+
+<section id="historia">
+
+<h2>📖 História dos Filmes</h2>
+
+<p>
+Toy Story conta a história de brinquedos que ganham vida quando os humanos não estão olhando.
+O líder dos brinquedos é Woody, o cowboy favorito de Andy.
+Tudo muda quando chega Buzz Lightyear, um patrulheiro espacial moderno.
+</p>
+
+<p>
+No primeiro filme, Woody sente ciúmes de Buzz, mas depois os dois se tornam grandes amigos.
+Nos outros filmes os brinquedos enfrentam novas aventuras e aprendem sobre amizade, coragem e crescer.
+</p>
+
+<img class="poster" src="https://upload.wikimedia.org/wikipedia/en/1/13/Toy_Story.jpg">
+
+</section>
+
+<section id="personagens">
+
+<h2>👥 Personagens</h2>
+
+<div class="card">
+<h3>Woody</h3>
+<img src="https://upload.wikimedia.org/wikipedia/en/9/99/Woody_Toy_Story.png">
+<p>Woody é um cowboy corajoso e o líder dos brinquedos de Andy.</p>
+</div>
+
+<div class="card">
+<h3>Buzz Lightyear</h3>
+<img src="https://upload.wikimedia.org/wikipedia/en/7/7e/Buzzlightyear.png">
+<p>Buzz é um patrulheiro espacial que acredita proteger a galáxia.</p>
+</div>
+
+<div class="card">
+<h3>Jessie</h3>
+<img src="https://upload.wikimedia.org/wikipedia/en/2/29/Jessie_Toy_Story.png">
+<p>Jessie é uma cowgirl divertida e muito energética.</p>
+</div>
+
+<div class="card">
+<h3>Rex</h3>
+<img src="https://upload.wikimedia.org/wikipedia/en/3/3d/Rex_toy_story.png">
+<p>Rex é um dinossauro amigável, mas muito medroso.</p>
+</div>
+
+</section>
+
+<section id="livros">
+
+<h2>📚 Livros de Toy Story</h2>
+
+<div class="card">
+<h3>Toy Story: A História do Filme</h3>
+<p>Livro infantil que conta a aventura de Woody e Buzz desde o começo.</p>
+</div>
+
+<div class="card">
+<h3>Buzz Lightyear: Aventuras Espaciais</h3>
+<p>Conta missões especiais do patrulheiro espacial Buzz Lightyear.</p>
+</div>
+
+<div class="card">
+<h3>As Aventuras de Woody</h3>
+<p>Histórias divertidas do cowboy ajudando seus amigos brinquedos.</p>
+</div>
+
+</section>
+
+<section id="quiz">
+
+<h2>🧠 Quiz Toy Story</h2>
+
+<p>1️⃣ Quem é o cowboy líder dos brinquedos?</p>
+<button onclick="resposta(1)">Buzz</button>
+<button onclick="resposta(2)">Woody</button>
+<button onclick="resposta(3)">Rex</button>
+
+<p>2️⃣ Quem é o patrulheiro espacial?</p>
+<button onclick="resposta(4)">Woody</button>
+<button onclick="resposta(5)">Buzz Lightyear</button>
+<button onclick="resposta(6)">Andy</button>
+
+<p>3️⃣ Qual personagem é uma cowgirl?</p>
+<button onclick="resposta(7)">Jessie</button>
+<button onclick="resposta(8)">Barbie</button>
+<button onclick="resposta(9)">Bo Peep</button>
+
+<p>4️⃣ Quem é o dinossauro verde?</p>
+<button onclick="resposta(10)">Rex</button>
+<button onclick="resposta(11)">Buzz</button>
+<button onclick="resposta(12)">Woody</button>
+
+<p id="resultado"></p>
+
+</section>
+
+<footer>
+
+<p>Site educativo sobre Toy Story • Projeto escolar</p>
+
+</footer>
+
+<script>
+
+let pontos = 0
+let perguntas = 4
+
+function resposta(opcao){
+
+if(opcao==2 || opcao==5 || opcao==7 || opcao==10){
+
+pontos++
+
+document.getElementById("resultado").innerHTML =
+"⭐ Resposta correta! Pontos: " + pontos + " / " + perguntas
+
+}else{
+
+document.getElementById("resultado").innerHTML =
+"❌ Resposta errada! Pontos: " + pontos + " / " + perguntas
+
+}
+
+}
+
+</script>
+
+</body>
+</html>
